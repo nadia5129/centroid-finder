@@ -267,8 +267,6 @@ GitHub Actions runs the Java tests on every pull request to `main`.
 
 ## Who did what
 
-<!-- Paris and Nadia: add your own lines below. Also agree on one honest sentence about how we used AI. -->
-
 - **Jessica:**
     - **VideoSummaryApp:** I worked on the main Java application that processes the video, tracks the object in each frame, and saves the tracking results to a CSV file.
     - **Express Server Setup:** I set up the Express server using app.ts and index.ts. This provided the starting structure for the backend and allowed us to build additional routes as the project grew.
